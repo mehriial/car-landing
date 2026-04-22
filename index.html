@@ -1,0 +1,1207 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Car</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="./css/styles.css">
+</head>
+
+<body>
+    <header class="position-fixed top-0 p-2 z-2 w-100 home-header bg-white">
+        <div class="container-fluid header-container">
+            <div class="d-flex align-items-center justify-content-between">
+
+                <a href="index.html" class="header-logo">
+                    <img src="assets/icons/logo.svg" alt="logo">
+                </a>
+
+                <nav class="header-nav d-none d-lg-block">
+                    <ul class="d-flex align-items-center list-unstyled mb-0 gap-4">
+                        <li><a class="nav-link fw-medium" href="#">Home</a></li>
+                        <li><a class="nav-link fw-medium" href="#">Listings</a></li>
+                        <li><a class="nav-link fw-medium" href="#">Blog</a></li>
+                        <li><a class="nav-link fw-medium" href="#">Pages</a></li>
+                        <li><a class="nav-link fw-medium" href="#">About</a></li>
+                        <li><a class="nav-link fw-medium" href="#">Contact</a></li>
+
+                        <li class="d-flex align-items-center gap-2 fw-medium">
+                            <img src="./assets/icons/phone.svg" alt="phone">
+                            <a class="nav-link fw-medium" href="tel:+75123456789">+75 123 456 789</a>
+                        </li>
+                    </ul>
+                </nav>
+
+                <div class="d-none d-lg-flex align-items-center gap-3 login-btn">
+                    <button class="btn">
+                        <img src="./assets/icons/user.svg" alt="user-icon">
+                        Sign in
+                    </button>
+                    <button class="btn submit-listing-btn">
+                        Submit Listing
+                    </button>
+                </div>
+
+                <i class="fa-solid fa-bars d-lg-none nav-menu-icon"></i>
+
+            </div>
+        </div>
+
+
+    </header>
+
+    <section class="hero-section">
+        <div class="container">
+            <div id="carouselExample" class="carousel slide">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <div class="carousel-caption d-none d-md-block">
+                            <p>The World's Largest Used Car Dealership</p>
+                            <h1 class="fw-medium hero-h1">Find Your Perfect Vehicle Online</h1>
+                        </div>
+                        <img src="./assets/images/hero-bg-car.png" class="d-block w-100" alt="hero-bg-car">
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample"
+                    data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExample"
+                    data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+        </div>
+        <div class="container mt-5">
+            <h2 class="fw-bold text-center mb-4">Select a Body Style</h2>
+
+            <div class="row text-center">
+
+                <div class="col-lg-2 col-md-4 col-6 mb-4">
+                    <div class="car-style">
+                        <img src="./assets/images/sedan.png" class="img-fluid">
+                        <p>Sedan</p>
+                    </div>
+                </div>
+
+                <div class="col-lg-2 col-md-4 col-6 mb-4">
+                    <div class="car-style">
+                        <img src="./assets/images/coupe.png" class="img-fluid">
+                        <p>Coupe</p>
+                    </div>
+                </div>
+
+                <div class="col-lg-2 col-md-4 col-6 mb-4">
+                    <div class="car-style">
+                        <img src="./assets/images/suv.png" class="img-fluid">
+                        <p>SUV</p>
+                    </div>
+                </div>
+
+                <div class="col-lg-2 col-md-4 col-6 mb-4">
+                    <div class="car-style">
+                        <img src="./assets/images/truck.png" class="img-fluid">
+                        <p>Truck</p>
+                    </div>
+                </div>
+
+                <div class="col-lg-2 col-md-4 col-6 mb-4">
+                    <div class="car-style">
+                        <img src="./assets/images/hat.png" class="img-fluid">
+                        <p>Hatchback</p>
+                    </div>
+                </div>
+
+                <div class="col-lg-2 col-md-4 col-6 mb-4">
+                    <div class="car-style">
+                        <img src="./assets/images/mini.png" class="img-fluid">
+                        <p>Convertible</p>
+                    </div>
+                </div>
+
+            </div>
+            <div class="container-fluid bg-second py-5">
+                <div class="container">
+                    <div class="row align-items-center">
+
+                        <div class="col-lg-5 mb-4">
+                            <h2 class="fw-bold">
+                                We're BIG on what <br> matters to you
+                            </h2>
+                        </div>
+
+                        <div class="col-lg-7">
+                            <div class="row">
+
+                                <div class="col-md-6 mb-4">
+                                    <img src="./assets/icons/f-d-1.svg">
+                                    <h5 class="my-2">Special Financing Offers</h5>
+                                    <p>Our stress-free finance department that can find financial solutions.</p>
+                                </div>
+
+                                <div class="col-md-6 mb-4">
+                                    <img src="./assets/icons/f-d-2.svg">
+                                    <h5 class="my-2">Trusted Car Dealership</h5>
+                                    <p>Our stress-free finance department that can find financial solutions.</p>
+                                </div>
+
+                                <div class="col-md-6 mb-4">
+                                    <img src="./assets/icons/f-d-3.svg">
+                                    <h5 class="my-2">Transparent Pricing</h5>
+                                    <p>Our stress-free finance department that can find financial solutions.</p>
+                                </div>
+
+                                <div class="col-md-6 mb-4">
+                                    <img src="./assets/icons/f-d-4.svg">
+                                    <h5 class="my-2">Expert Car Service</h5>
+                                    <p>Our stress-free finance department that can find financial solutions.</p>
+                                </div>
+
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+    </section>
+
+    <section class="searched-car-section container p-4">
+        <h2 class="fw-bold text-center mb-5 fs-2 text-p-dark">The Most Searched Cars</h2>
+        <ul class="nav nav-pills mb-3 d-flex align-items-center justify-content-center searched-car-tabs" id="pills-tab"
+            role="tablist">
+            <li class="nav-item" role="presentation">
+                <button class="nav-link active" id="pills-home-tab" data-bs-toggle="pill" type="button" role="tab"
+                    aria-controls="pills-home" aria-selected="true">Sedan</button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" id="pills-profile-tab" data-bs-toggle="pill" type="button" role="tab"
+                    aria-controls="pills-profile" aria-selected="false">SUV</button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" id="pills-profile-tab" data-bs-toggle="pill" type="button" role="tab"
+                    aria-controls="pills-profile" aria-selected="false">Convertible</button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" id="pills-profile-tab" data-bs-toggle="pill" type="button" role="tab"
+                    aria-controls="pills-profile" aria-selected="false">Hatchback</button>
+            </li>
+        </ul>
+
+        <div class="row mt-4">
+            <div class="col-lg-3 col-md-6 mb-4">
+                <div class="car-item">
+                    <div class="position-relative">
+                        <a href="#">
+                            <img src="./assets/images/car-9.png" alt="car-9" class="w-100 h-100 object-fit-cover">
+                        </a>
+                        <div class="bookmark-icon position-absolute">
+                            <i class="fa-regular fa-bookmark"></i>
+                        </div>
+                    </div>
+                    <div class="car-details">
+                        <div class="car-info">
+                            <h5>T-Cross – 2023</h5>
+                            <p>4.0 D5 PowerPulse Momentum 5dr AW…</p>
+                        </div>
+                        <div class="car-params d-flex align-items-center justify-content-between">
+                            <div class="car-params-icon">
+                                <img src="./assets/icons/spidometr.svg" alt="spidometr">
+                                <span>15 Miles</span>
+                            </div>
+                            <div class="car-params-icon">
+                                <img src="./assets/icons/petrol.svg" alt="petrol">
+                                <span>Petrol</span>
+                            </div>
+                            <div class="car-params-icon">
+                                <img src="./assets/icons/cvt.svg" alt="cvt">
+                                <span>CVT</span>
+                            </div>
+                        </div>
+                        <div class="d-flex align-items-center justify-content-between car-price">
+                            <div class="price-content">
+                                <p class="mb-0 price">$15,000</p>
+                            </div>
+                            <a href="#" class="d-block">
+                                View Details
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                                    class="bi bi-arrow-up-right" viewBox="0 0 16 16">
+                                    <path fill-rule="evenodd"
+                                        d="M14 2.5a.5.5 0 0 0-.5-.5h-6a.5.5 0 0 0 0 1h4.793L2.146 13.146a.5.5 0 0 0 .708.708L13 3.707V8.5a.5.5 0 0 0 1 0z" />
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6 mb-4">
+                <div class="car-item">
+                    <div class="position-relative">
+                        <a href="#">
+                            <img src="./assets/images/car-10.png" alt="car-10" class="w-100 h-100 object-fit-cover">
+                        </a>
+                        <div class="bookmark-icon position-absolute">
+                            <i class="fa-regular fa-bookmark"></i>
+                        </div>
+                        <span class="great-price car-tag">
+                            Great Price
+                        </span>
+                    </div>
+                    <div class="car-details">
+                        <div class="car-info">
+                            <h5>BMW X8 – 5.0</h5>
+                            <p>4.0 D5 PowerPulse Momentum 5dr AW…</p>
+                        </div>
+                        <div class="car-params d-flex align-items-center justify-content-between">
+                            <div class="car-params-icon">
+                                <img src="./assets/icons/spidometr.svg" alt="spidometr">
+                                <span>100 Miles</span>
+                            </div>
+                            <div class="car-params-icon">
+                                <img src="./assets/icons/petrol.svg" alt="petrol">
+                                <span>Hybrid</span>
+                            </div>
+                            <div class="car-params-icon">
+                                <img src="./assets/icons/cvt.svg" alt="cvt">
+                                <span>CVT</span>
+                            </div>
+                        </div>
+                        <div class="d-flex align-items-center justify-content-between car-price">
+                            <div class="price-content">
+                                <p class="mb-0 price">$12,000</p>
+                            </div>
+                            <a href="#" class="d-block">
+                                View Details
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                                    class="bi bi-arrow-up-right" viewBox="0 0 16 16">
+                                    <path fill-rule="evenodd"
+                                        d="M14 2.5a.5.5 0 0 0-.5-.5h-6a.5.5 0 0 0 0 1h4.793L2.146 13.146a.5.5 0 0 0 .708.708L13 3.707V8.5a.5.5 0 0 0 1 0z" />
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6 mb-4">
+                <div class="car-item">
+                    <div class="position-relative">
+                        <a href="#">
+                            <img src="./assets/images/car-11.png" alt="car-11" class="w-100 h-100 object-fit-cover">
+                        </a>
+                        <div class="bookmark-icon position-absolute">
+                            <i class="fa-regular fa-bookmark"></i>
+                        </div>
+                        <span class="sale car-tag">
+                            sale
+                        </span>
+                    </div>
+                    <div class="car-details">
+                        <div class="car-info">
+                            <h5>Ranger Black – 2021</h5>
+                            <p>2.0 D5 PowerPulse Momentum 5dr AW...</p>
+                        </div>
+                        <div class="car-params d-flex align-items-center justify-content-between">
+                            <div class="car-params-icon">
+                                <img src="./assets/icons/spidometr.svg" alt="spidometr">
+                                <span>250 Miles</span>
+                            </div>
+                            <div class="car-params-icon">
+                                <img src="./assets/icons/petrol.svg" alt="petrol">
+                                <span>Petrol</span>
+                            </div>
+                            <div class="car-params-icon">
+                                <img src="./assets/icons/cvt.svg" alt="cvt">
+                                <span>Manual</span>
+                            </div>
+                        </div>
+                        <div class="d-flex align-items-center justify-content-between car-price">
+                            <div class="price-content">
+                                <p class="del-price">$180,000</p>
+                                <p class="mb-0 price">$165,000</p>
+                            </div>
+                            <a href="#" class="d-block">
+                                View Details
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                                    class="bi bi-arrow-up-right" viewBox="0 0 16 16">
+                                    <path fill-rule="evenodd"
+                                        d="M14 2.5a.5.5 0 0 0-.5-.5h-6a.5.5 0 0 0 0 1h4.793L2.146 13.146a.5.5 0 0 0 .708.708L13 3.707V8.5a.5.5 0 0 0 1 0z" />
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 mb-4">
+                <div class="car-item">
+                    <div class="position-relative">
+                        <a href="#">
+                            <img src="./assets/images/car-12.png" alt="car-12" class="w-100 h-100 object-fit-cover">
+                        </a>
+                        <div class="bookmark-icon position-absolute">
+                            <i class="fa-regular fa-bookmark"></i>
+                        </div>
+                        <span class="sale car-tag">
+                            sale
+                        </span>
+                    </div>
+                    <div class="car-details">
+                        <div class="car-info">
+                            <h5>Audi A4 – 2022</h5>
+                            <p>2.0 D5 PowerPulse Momentum 5dr AW...</p>
+                        </div>
+                        <div class="car-params d-flex align-items-center justify-content-between">
+                            <div class="car-params-icon">
+                                <img src="./assets/icons/spidometr.svg" alt="spidometr">
+                                <span>150 Miles</span>
+                            </div>
+                            <div class="car-params-icon">
+                                <img src="./assets/icons/petrol.svg" alt="petrol">
+                                <span>Diesel</span>
+                            </div>
+                            <div class="car-params-icon">
+                                <img src="./assets/icons/cvt.svg" alt="cvt">
+                                <span>CVT</span>
+                            </div>
+                        </div>
+                        <div class="d-flex align-items-center justify-content-between car-price">
+                            <div class="price-content">
+                                <p class="mb-0 price">$120,000</p>
+                            </div>
+                            <a href="#" class="d-block">
+                                View Details
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                                    class="bi bi-arrow-up-right" viewBox="0 0 16 16">
+                                    <path fill-rule="evenodd"
+                                        d="M14 2.5a.5.5 0 0 0-.5-.5h-6a.5.5 0 0 0 0 1h4.793L2.146 13.146a.5.5 0 0 0 .708.708L13 3.707V8.5a.5.5 0 0 0 1 0z" />
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="d-flex justify-content-center align-items-center mt-5">
+            <button type="button" class="slide-btn btn btn-outline">
+                <i class="fa-solid fa-angle-left"></i>
+            </button>
+            <button type="button" class="slide-btn btn btn-outline">
+                <i class="fa-solid fa-angle-right"></i>
+            </button>
+        </div>
+
+        <div class="electrik-car-section my-5 py-5">
+            <div class="row">
+                <div class="col-md-6 mb-4">
+                    <div class="blue e-car">
+                        <h6>Are You Looking For a Car?</h6>
+                        <p>We are committed to providing our customers with exceptional service.</p>
+                        <div class="d-flex align-items-center justify-content-between gap-2">
+                            <button class="btn btn-primary">Get started
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                                    class="bi bi-arrow-up-right" viewBox="0 0 16 16">
+                                    <path fill-rule="evenodd"
+                                        d="M14 2.5a.5.5 0 0 0-.5-.5h-6a.5.5 0 0 0 0 1h4.793L2.146 13.146a.5.5 0 0 0 .708.708L13 3.707V8.5a.5.5 0 0 0 1 0z" />
+                                </svg>
+                            </button>
+                            <img src="./assets/icons/electric-car.svg" alt="electric-car" class="electric-car">
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 mb-4">
+                    <div class="pink e-car">
+                        <h6>Do You Want to Sell a Car?</h6>
+                        <p>We are committed to providing our customers with
+                            exceptional service.</p>
+                        <div class="d-flex align-items-center justify-content-between gap-2">
+                            <button class="btn btn-dark">Get started
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                                    class="bi bi-arrow-up-right" viewBox="0 0 16 16">
+                                    <path fill-rule="evenodd"
+                                        d="M14 2.5a.5.5 0 0 0-.5-.5h-6a.5.5 0 0 0 0 1h4.793L2.146 13.146a.5.5 0 0 0 .708.708L13 3.707V8.5a.5.5 0 0 0 1 0z" />
+                                </svg>
+                            </button>
+                            <img src="./assets/icons/electric-car2.svg" alt="electric-car2" class="electric-car">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="recommend-car-section container">
+        <h2 class="fw-bold text-center mb-5 fs-2 text-p-dark">Recommended Cars For You</h2>
+        <div class="row mt-4">
+            <div class="col-lg-3 col-md-6 mb-4">
+                <div class="car-item">
+                    <div class="position-relative">
+                        <a href="#">
+                            <img src="./assets/images/car6.png" alt="car-6" class="w-100 h-100 object-fit-cover">
+                        </a>
+                        <div class="bookmark-icon position-absolute">
+                            <i class="fa-regular fa-bookmark"></i>
+                        </div>
+                        <span class="great-price car-tag">
+                            Great Price
+                        </span>
+                    </div>
+                    <div class="car-details">
+                        <div class="car-info">
+                            <h5>Mercedes-Benz, C Class</h5>
+                            <p>2.0 D5 PowerPulse Momentum 5dr AW…</p>
+                        </div>
+                        <div class="car-params d-flex align-items-center justify-content-between">
+                            <div class="car-params-icon">
+                                <img src="./assets/icons/spidometr.svg" alt="spidometr">
+                                <span>100 Miles</span>
+                            </div>
+                            <div class="car-params-icon">
+                                <img src="./assets/icons/petrol.svg" alt="petrol">
+                                <span>Petrol</span>
+                            </div>
+                            <div class="car-params-icon">
+                                <img src="./assets/icons/cvt.svg" alt="cvt">
+                                <span>Automatic</span>
+                            </div>
+                        </div>
+                        <div class="d-flex align-items-center justify-content-between car-price">
+                            <div class="price-content">
+                                <p class="del-price">$40,000</p>
+                                <p class="mb-0 price">$35,000</p>
+                            </div>
+                            <a href="#" class="d-block">
+                                View Details
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                                    class="bi bi-arrow-up-right" viewBox="0 0 16 16">
+                                    <path fill-rule="evenodd"
+                                        d="M14 2.5a.5.5 0 0 0-.5-.5h-6a.5.5 0 0 0 0 1h4.793L2.146 13.146a.5.5 0 0 0 .708.708L13 3.707V8.5a.5.5 0 0 0 1 0z" />
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6 mb-4">
+                <div class="car-item">
+                    <div class="position-relative">
+                        <a href="#">
+                            <img src="./assets/images/car-11.png" alt="car-11" class="w-100 h-100 object-fit-cover">
+                        </a>
+                        <div class="bookmark-icon position-absolute">
+                            <i class="fa-regular fa-bookmark"></i>
+                        </div>
+                        <span class="sale car-tag">
+                            Sale
+                        </span>
+                    </div>
+                    <div class="car-details">
+                        <div class="car-info">
+                            <h5>Ranger Black – 2021</h5>
+                            <p>2.0 D5 PowerPulse Momentum 5dr AW…</p>
+                        </div>
+                        <div class="car-params d-flex align-items-center justify-content-between">
+                            <div class="car-params-icon">
+                                <img src="./assets/icons/spidometr.svg" alt="spidometr">
+                                <span>250 Miles</span>
+                            </div>
+                            <div class="car-params-icon">
+                                <img src="./assets/icons/petrol.svg" alt="petrol">
+                                <span>Hybrid</span>
+                            </div>
+                            <div class="car-params-icon">
+                                <img src="./assets/icons/cvt.svg" alt="cvt">
+                                <span>Manual</span>
+                            </div>
+                        </div>
+                        <div class="d-flex align-items-center justify-content-between car-price">
+                            <div class="price-content">
+                                <p class="del-price">$180,000</p>
+                                <p class="mb-0 price">$165,000</p>
+                            </div>
+                            <a href="#" class="d-block">
+                                View Details
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                                    class="bi bi-arrow-up-right" viewBox="0 0 16 16">
+                                    <path fill-rule="evenodd"
+                                        d="M14 2.5a.5.5 0 0 0-.5-.5h-6a.5.5 0 0 0 0 1h4.793L2.146 13.146a.5.5 0 0 0 .708.708L13 3.707V8.5a.5.5 0 0 0 1 0z" />
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6 mb-4">
+                <div class="car-item">
+                    <div class="position-relative">
+                        <a href="#">
+                            <img src="./assets/images/car3.png" alt="car-3" class="w-100 h-100 object-fit-cover">
+                        </a>
+                        <div class="bookmark-icon position-absolute">
+                            <i class="fa-regular fa-bookmark"></i>
+                        </div>
+                        <span class="sale car-tag">
+                            Low Mileage
+                        </span>
+                    </div>
+                    <div class="car-details">
+                        <div class="car-info">
+                            <h5>Ranger White – 2022</h5>
+                            <p>2.0 D5 PowerPulse Momentum 5dr AW...</p>
+                        </div>
+                        <div class="car-params d-flex align-items-center justify-content-between">
+                            <div class="car-params-icon">
+                                <img src="./assets/icons/spidometr.svg" alt="spidometr">
+                                <span>30000 Miles</span>
+                            </div>
+                            <div class="car-params-icon">
+                                <img src="./assets/icons/petrol.svg" alt="petrol">
+                                <span>Diesel</span>
+                            </div>
+                            <div class="car-params-icon">
+                                <img src="./assets/icons/cvt.svg" alt="cvt">
+                                <span>Manual</span>
+                            </div>
+                        </div>
+                        <div class="d-flex align-items-center justify-content-between car-price">
+                            <div class="price-content">
+                                <p class="mb-0 price">$25,000</p>
+                            </div>
+                            <a href="#" class="d-block">
+                                View Details
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                                    class="bi bi-arrow-up-right" viewBox="0 0 16 16">
+                                    <path fill-rule="evenodd"
+                                        d="M14 2.5a.5.5 0 0 0-.5-.5h-6a.5.5 0 0 0 0 1h4.793L2.146 13.146a.5.5 0 0 0 .708.708L13 3.707V8.5a.5.5 0 0 0 1 0z" />
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6 mb-4">
+                <div class="car-item">
+                    <div class="position-relative">
+                        <a href="#">
+                            <img src="./assets/images/car1.png" alt="car-1" class="w-100 h-100 object-fit-cover">
+                        </a>
+                        <div class="bookmark-icon position-absolute">
+                            <i class="fa-regular fa-bookmark"></i>
+                        </div>
+                        <span class="sale car-tag">
+                            sale
+                        </span>
+                    </div>
+                    <div class="car-details">
+                        <div class="car-info">
+                            <h5>Ford Explorer 2023</h5>
+                            <p>3.5 D5 PowerPulse Momentum 5dr AW…</p>
+                        </div>
+                        <div class="car-params d-flex align-items-center justify-content-between">
+                            <div class="car-params-icon">
+                                <img src="./assets/icons/spidometr.svg" alt="spidometr">
+                                <span>10 Miles</span>
+                            </div>
+                            <div class="car-params-icon">
+                                <img src="./assets/icons/petrol.svg" alt="petrol">
+                                <span>Diesel</span>
+                            </div>
+                            <div class="car-params-icon">
+                                <img src="./assets/icons/cvt.svg" alt="cvt">
+                                <span>CVT</span>
+                            </div>
+                        </div>
+                        <div class="d-flex align-items-center justify-content-between car-price">
+                            <div class="price-content">
+                                <p class="mb-0 price">$35,000</p>
+                            </div>
+                            <a href="#" class="d-block">
+                                View Details
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                                    class="bi bi-arrow-up-right" viewBox="0 0 16 16">
+                                    <path fill-rule="evenodd"
+                                        d="M14 2.5a.5.5 0 0 0-.5-.5h-6a.5.5 0 0 0 0 1h4.793L2.146 13.146a.5.5 0 0 0 .708.708L13 3.707V8.5a.5.5 0 0 0 1 0z" />
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="d-flex justify-content-center align-items-center mt-5">
+            <button type="button" class="slide-btn btn btn-outline">
+                <i class="fa-solid fa-angle-left"></i>
+            </button>
+            <button type="button" class="slide-btn btn btn-outline">
+                <i class="fa-solid fa-angle-right"></i>
+            </button>
+        </div>
+    </section>
+
+    <section class="car-online-section ">
+        <div class="row mt-5">
+            <div class="col-md-6">
+                <div class="c-o-item ">
+                    <img src="./assets/images/h10.png" alt="">
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="c-o-item info">
+                    <div class="info-container">
+                        <h6>Online, in-person,
+                            everywhere</h6>
+                        <p>Choose from thousands of vehicles from multiple brands and buy online with Click
+                            & Drive, or visit us at one of our dealerships today.</p>
+                        <button class="btn btn-outline">Get started
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                                class="bi bi-arrow-up-right" viewBox="0 0 16 16">
+                                <path fill-rule="evenodd"
+                                    d="M14 2.5a.5.5 0 0 0-.5-.5h-6a.5.5 0 0 0 0 1h4.793L2.146 13.146a.5.5 0 0 0 .708.708L13 3.707V8.5a.5.5 0 0 0 1 0z" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <section class="statistics  w-100 overflow-x-auto container d-flex align-items-center justify-content-between">
+        <div class="st-item p-5">
+            <p class="st-value mb-2 fs-3 fw-bold">836M</p>
+            <span class="st-span">CARS FOR SALE</span>
+        </div>
+        <div class="st-item p-5">
+            <p class="st-value mb-2 fs-3 fw-bold">738M</p>
+            <span class="st-span">DEALER REVIEWS</span>
+        </div>
+        <div class="st-item p-5">
+            <p class="st-value mb-2 fs-3 fw-bold">100M</p>
+            <span class="st-span">VISITORS PER DAY</span>
+        </div>
+        <div class="st-item p-5">
+            <p class="st-value mb-2 fs-3 fw-bold">338M</p>
+            <span class="st-span">VERIFIED DEALERS</span>
+        </div>
+    </section>
+
+    <section class="upcoming-car-section container mt-5">
+        <h2 class="fw-bold text-center mb-5 fs-2 text-p-dark">Upcoming Cars</h2>
+        <div class="row mt-4">
+            <div class="col-lg-3 col-md-6 mb-4">
+                <div class="car-item">
+                    <div class="position-relative">
+                        <a href="#">
+                            <img src="./assets/images/car-9.png" alt="car-9" class="w-100 h-100 object-fit-cover">
+                        </a>
+                        <div class="bookmark-icon position-absolute">
+                            <i class="fa-regular fa-bookmark"></i>
+                        </div>
+                    </div>
+                    <div class="car-details">
+                        <div class="car-info">
+                            <h5>T-Cross – 2023</h5>
+                            <p>4.0 D5 PowerPulse Momentum 5dr AW…</p>
+                        </div>
+                        <div class="car-params d-flex align-items-center justify-content-between">
+                            <div class="car-params-icon">
+                                <img src="./assets/icons/spidometr.svg" alt="spidometr">
+                                <span>15 Miles</span>
+                            </div>
+                            <div class="car-params-icon">
+                                <img src="./assets/icons/petrol.svg" alt="petrol">
+                                <span>Petrol</span>
+                            </div>
+                            <div class="car-params-icon">
+                                <img src="./assets/icons/cvt.svg" alt="cvt">
+                                <span>CVT</span>
+                            </div>
+                        </div>
+                        <div class="d-flex align-items-center justify-content-between car-price">
+                            <div class="price-content">
+                                <p class="mb-0 price">$15,000</p>
+                            </div>
+                            <a href="#" class="d-block">
+                                View Details
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                                    class="bi bi-arrow-up-right" viewBox="0 0 16 16">
+                                    <path fill-rule="evenodd"
+                                        d="M14 2.5a.5.5 0 0 0-.5-.5h-6a.5.5 0 0 0 0 1h4.793L2.146 13.146a.5.5 0 0 0 .708.708L13 3.707V8.5a.5.5 0 0 0 1 0z" />
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+            <div class="col-lg-3 col-md-6 mb-4">
+                <div class="car-item">
+                    <div class="position-relative">
+                        <a href="#">
+                            <img src="./assets/images/car14.png" alt="car-14" class="w-100 h-100 object-fit-cover">
+                        </a>
+                        <div class="bookmark-icon position-absolute">
+                            <i class="fa-regular fa-bookmark"></i>
+                        </div>
+                    </div>
+                    <div class="car-details">
+                        <div class="car-info">
+                            <h5>C-Class – 2023</h5>
+                            <p>4.0 D5 PowerPulse Momentum 5dr AW…</p>
+                        </div>
+                        <div class="car-params d-flex align-items-center justify-content-between">
+                            <div class="car-params-icon">
+                                <img src="./assets/icons/spidometr.svg" alt="spidometr">
+                                <span>50 Miles</span>
+                            </div>
+                            <div class="car-params-icon">
+                                <img src="./assets/icons/petrol.svg" alt="petrol">
+                                <span>Petrol</span>
+                            </div>
+                            <div class="car-params-icon">
+                                <img src="./assets/icons/cvt.svg" alt="cvt">
+                                <span>Automatic</span>
+                            </div>
+                        </div>
+                        <div class="d-flex align-items-center justify-content-between car-price">
+                            <div class="price-content">
+                                <p class="mb-0 price">$150,000</p>
+                            </div>
+                            <a href="#" class="d-block">
+                                View Details
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                                    class="bi bi-arrow-up-right" viewBox="0 0 16 16">
+                                    <path fill-rule="evenodd"
+                                        d="M14 2.5a.5.5 0 0 0-.5-.5h-6a.5.5 0 0 0 0 1h4.793L2.146 13.146a.5.5 0 0 0 .708.708L13 3.707V8.5a.5.5 0 0 0 1 0z" />
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6 mb-4">
+                <div class="car-item">
+                    <div class="position-relative">
+                        <a href="#">
+                            <img src="./assets/images/car13.png" alt="car-13" class="w-100 h-100 object-fit-cover">
+                        </a>
+                        <div class="bookmark-icon position-absolute">
+                            <i class="fa-regular fa-bookmark"></i>
+                        </div>
+                        <span class="great-price car-tag">
+                            great price
+                        </span>
+                    </div>
+                    <div class="car-details">
+                        <div class="car-info">
+                            <h5>Ford Transit – 2021</h5>
+                            <p>4.0 D5 PowerPulse Momentum 5dr AW…</p>
+                        </div>
+                        <div class="car-params d-flex align-items-center justify-content-between">
+                            <div class="car-params-icon">
+                                <img src="./assets/icons/spidometr.svg" alt="spidometr">
+                                <span>2500 Miles</span>
+                            </div>
+                            <div class="car-params-icon">
+                                <img src="./assets/icons/petrol.svg" alt="petrol">
+                                <span>Diesel</span>
+                            </div>
+                            <div class="car-params-icon">
+                                <img src="./assets/icons/cvt.svg" alt="cvt">
+                                <span>Manual</span>
+                            </div>
+                        </div>
+                        <div class="d-flex align-items-center justify-content-between car-price">
+                            <div class="price-content">
+                                <p class="mb-0 price">$22,000</p>
+                            </div>
+                            <a href="#" class="d-block">
+                                View Details
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                                    class="bi bi-arrow-up-right" viewBox="0 0 16 16">
+                                    <path fill-rule="evenodd"
+                                        d="M14 2.5a.5.5 0 0 0-.5-.5h-6a.5.5 0 0 0 0 1h4.793L2.146 13.146a.5.5 0 0 0 .708.708L13 3.707V8.5a.5.5 0 0 0 1 0z" />
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6 mb-4">
+                <div class="car-item">
+                    <div class="position-relative">
+                        <a href="#">
+                            <img src="./assets/images/car19.png" alt="car-19" class="w-100 h-100 object-fit-cover">
+                        </a>
+                        <div class="bookmark-icon position-absolute">
+                            <i class="fa-regular fa-bookmark"></i>
+                        </div>
+                        <span class="sale car-tag">
+                            Low Mileage
+                        </span>
+                    </div>
+                    <div class="car-details">
+                        <div class="car-info">
+                            <h5>New GLC – 2023</h5>
+                            <p>4.0 D5 PowerPulse Momentum 5dr AW…</p>
+                        </div>
+                        <div class="car-params d-flex align-items-center justify-content-between">
+                            <div class="car-params-icon">
+                                <img src="./assets/icons/spidometr.svg" alt="spidometr">
+                                <span>50 Miles</span>
+                            </div>
+                            <div class="car-params-icon">
+                                <img src="./assets/icons/petrol.svg" alt="petrol">
+                                <span>Petrol</span>
+                            </div>
+                            <div class="car-params-icon">
+                                <img src="./assets/icons/cvt.svg" alt="cvt">
+                                <span>Automatic</span>
+                            </div>
+                        </div>
+                        <div class="d-flex align-items-center justify-content-between car-price">
+                            <div class="price-content">
+                                <p class="mb-0 price">$95,000</p>
+                            </div>
+                            <a href="#" class="d-block">
+                                View Details
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                                    class="bi bi-arrow-up-right" viewBox="0 0 16 16">
+                                    <path fill-rule="evenodd"
+                                        d="M14 2.5a.5.5 0 0 0-.5-.5h-6a.5.5 0 0 0 0 1h4.793L2.146 13.146a.5.5 0 0 0 .708.708L13 3.707V8.5a.5.5 0 0 0 1 0z" />
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="d-flex justify-content-center align-items-center mt-5">
+            <button type="button" class="slide-btn btn btn-outline">
+                <i class="fa-solid fa-angle-left"></i>
+            </button>
+            <button type="button" class="slide-btn btn btn-outline">
+                <i class="fa-solid fa-angle-right"></i>
+            </button>
+        </div>
+    </section>
+
+    <section class="customer-section my-5 py-5">
+        <div class="container">
+            <div class="row">
+
+                <div class="col-lg-5 mb-4">
+                    <div class="cs-item d-flex flex-column gap-2 text-center text-lg-start">
+                        <h6 class="fw-bold fs-1">What our customers say</h6>
+                        <span class="fw-medium">Great</span>
+                        <img src="./assets/images/stars.png" alt="stars" class="stars mx-auto mx-lg-0">
+                        <span>Based on 5,801 reviews</span>
+                        <img src="./assets/images/trustpilot.png" alt="trustpilot" class="trustpilot mx-auto mx-lg-0">
+                    </div>
+                </div>
+
+                <div class="col-lg-7">
+                    <div class="cs-item">
+
+                        <div class="d-flex justify-content-lg-end justify-content-center align-items-center mt-3">
+                            <button type="button" class="slide-btn btn btn-outline me-2">
+                                <i class="fa-solid fa-angle-left"></i>
+                            </button>
+                            <button type="button" class="slide-btn btn btn-outline">
+                                <i class="fa-solid fa-angle-right"></i>
+                            </button>
+                        </div>
+
+                        <div
+                            class="d-flex align-items-center justify-content-center justify-content-lg-start gap-2 mt-3">
+                            <img src="./assets/images/stars.png" alt="stars" class="stars">
+                            <span class="check-icon"><i class="fa-solid fa-check"></i></span>
+                            <span class="verified-span">Verified</span>
+                        </div>
+
+                        <div class="text-p-dark mt-3 text-center text-lg-start">
+                            <h6 class="fw-medium mb-0 fs-18">Ali TUFAN</h6>
+                            <span class="fs-14">Designer</span>
+                            <p class="mt-3 fs-20 fw-medium">
+                                I'd suggest Macklin Motors Nissan Glasgow South to a friend
+                                because I had great service from my salesman Patrick and all
+                                of the team.
+                            </p>
+                        </div>
+
+                        <div
+                            class="d-flex align-items-center justify-content-center justify-content-lg-start gap-3 mt-3">
+                            <img src="./assets/images/team6.png" alt="team" class="team-img active">
+                            <img src="./assets/images/team8.png" alt="team" class="team-img">
+                            <img src="./assets/images/team5.png" alt="team" class="team-img">
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="latest-section container mt-5">
+
+        <div class="d-flex align-items-center justify-content-between flex-wrap gap-2">
+            <h2 class="fw-bold fs-3 text-p-dark">Latest Blog Posts</h2>
+            <a href="#" class="d-block view-all">
+                View All
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                    class="bi bi-arrow-up-right" viewBox="0 0 16 16">
+                    <path fill-rule="evenodd"
+                        d="M14 2.5a.5.5 0 0 0-.5-.5h-6a.5.5 0 0 0 0 1h4.793L2.146 13.146a.5.5 0 0 0 .708.708L13 3.707V8.5a.5.5 0 0 0 1 0z" />
+                </svg>
+            </a>
+        </div>
+
+        <div class="row mt-4">
+
+            <div class="col-lg-4 col-md-6 mb-4">
+                <div class="blog">
+                    <div class="position-relative">
+                        <a href="#">
+                            <img class="blog-img-top w-100" src="./assets/images/blog8.png" alt="blog8">
+                        </a>
+                        <span class="bg-white text-p-dark car-tag">sound</span>
+                    </div>
+                    <div class="blog-body mt-2">
+                        <div class="d-flex align-items-center gap-2 flex-wrap">
+                            <span>Admin</span>
+                            <img src="./assets/icons/dot.svg" alt="dot">
+                            <span>November 22, 2023</span>
+                        </div>
+                        <p class="fw-medium fs-18 mt-2">
+                            2024 BMW ALPINA XB7 with exclusive details, extraordinary
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 mb-4">
+                <div class="blog">
+                    <div class="position-relative">
+                        <a href="#">
+                            <img class="blog-img-top w-100" src="./assets/images/blog7.png" alt="blog7">
+                        </a>
+                        <span class="bg-white text-p-dark car-tag">Accessories</span>
+                    </div>
+                    <div class="blog-body mt-2">
+                        <div class="d-flex align-items-center gap-2 flex-wrap">
+                            <span>Admin</span>
+                            <img src="./assets/icons/dot.svg" alt="dot">
+                            <span>November 22, 2023</span>
+                        </div>
+                        <p class="fw-medium fs-18 mt-2">
+                            BMW X6 M50i is designed to exceed your sportiest.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 mb-4">
+                <div class="blog">
+                    <div class="position-relative">
+                        <a href="#">
+                            <img class="blog-img-top w-100" src="./assets/images/blog9.png" alt="blog9">
+                        </a>
+                        <span class="bg-white text-p-dark car-tag">Exterior</span>
+                    </div>
+                    <div class="blog-body mt-2">
+                        <div class="d-flex align-items-center gap-2 flex-wrap">
+                            <span>Admin</span>
+                            <img src="./assets/icons/dot.svg" alt="dot">
+                            <span>November 22, 2023</span>
+                        </div>
+                        <p class="fw-medium fs-18 mt-2">
+                            BMW X5 Gold 2024 Sport Review: Light on Sport
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="brands-section container mt-5">
+        <div class="d-flex align-items-center justify-content-between">
+            <h2 class="fw-bold text-p-dark">Explore Our Premium Brands</h2>
+            <a href="#" class="d-block view-all">
+                Show All Brands
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                    class="bi bi-arrow-up-right" viewBox="0 0 16 16">
+                    <path fill-rule="evenodd"
+                        d="M14 2.5a.5.5 0 0 0-.5-.5h-6a.5.5 0 0 0 0 1h4.793L2.146 13.146a.5.5 0 0 0 .708.708L13 3.707V8.5a.5.5 0 0 0 1 0z" />
+                </svg>
+            </a>
+        </div>
+        <div class="d-flex align-items-center justify-content-between mt-4 brand-flex  w-100 overflow-x-auto">
+            <div class="brand d-flex align-items-center justify-content-center flex-column">
+                <img src="./assets/images/b1.png" alt="brands" class="brand-image">
+                <p class="mt-1 fs-18 fw-medium">Audi</p>
+            </div>
+            <div class="brand d-flex align-items-center justify-content-center flex-column">
+                <img src="./assets/images/b2.png" alt="brands" class="brand-image">
+                <p class="mt-1 fs-18 fw-medium">BMW</p>
+            </div>
+            <div class="brand d-flex align-items-center justify-content-center flex-column">
+                <img src="./assets/images/b3.png" alt="brands" class="brand-image">
+                <p class="mt-1 fs-18 fw-medium">Ford</p>
+            </div>
+            <div class="brand d-flex align-items-center justify-content-center flex-column">
+                <img src="./assets/images/b4.png" alt="brands" class="brand-image">
+                <p class="mt-1 fs-18 fw-medium">Mercedes Benz</p>
+            </div>
+            <div class="brand d-flex align-items-center justify-content-center flex-column">
+                <img src="./assets/images/b5.png" alt="brands" class="brand-image">
+                <p class="mt-1 fs-18 fw-medium">Peugeot</p>
+            </div>
+            <div class="brand d-flex align-items-center justify-content-center flex-column">
+                <img src="./assets/images/b6.png" alt="brands" class="brand-image">
+                <p class="mt-1 fs-18 fw-medium">Audi</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact-section mt-5 py-5">
+        <div class="container">
+            <div class="row align-items-center">
+
+                <div class="col-lg-6 mb-4">
+                    <div class="ct-item text-center">
+                        <img src="./assets/images/h74.png" alt="contact-image" class="img-fluid">
+                    </div>
+                </div>
+
+                <div class="col-lg-6">
+                    <div class="ct-item">
+
+                        <p class="fw-bold fs-1">
+                            Have more questions? Don't hesitate to reach us
+                        </p>
+
+                        <address class="mb-3">
+                            123 Queensberry Street, North Melbourne VIC3051, Australia.
+                        </address>
+
+                        <div class="d-flex align-items-center gap-2 flex-column flex-sm-row">
+
+                            <a href="tel:+76956039999">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                                    class="bi bi-phone" viewBox="0 0 16 16">
+                                    <path
+                                        d="M11 1a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1zM5 0a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2z" />
+                                    <path d="M8 14a1 1 0 1 0 0-2 1 1 0 0 0 0 2" />
+                                </svg>
+                                +76 956 039 999
+                            </a>
+
+                            <a href="mailto:ali@boxcars.com">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                                    class="bi bi-envelope" viewBox="0 0 16 16">
+                                    <path
+                                        d="M0 4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2zm2-1a1 1 0 0 0-1 1v.217l7 4.2 7-4.2V4a1 1 0 0 0-1-1zm13 2.383-4.708 2.825L15 11.105zm-.034 6.876-5.64-3.471L8 9.583l-1.326-.795-5.64 3.47A1 1 0 0 0 2 13h12a1 1 0 0 0 .966-.741M1 11.105l4.708-2.897L1 5.383z" />
+                                </svg>
+                                ali@boxcars.com
+                            </a>
+
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer-section p-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-2 col-md-4 col-6 my-3">
+                    <h6>Company</h6>
+                    <ul>
+                        <li>About Us</li>
+                        <li>Blog</li>
+                        <li>Services</li>
+                        <li>FAQs</li>
+                        <li>Terms</li>
+                        <li>Contact Us</li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-2 col-md-4 col-6 my-3">
+                    <h6>Quick Links</h6>
+                    <ul>
+                        <li>Get in Touch</li>
+                        <li>Help center</li>
+                        <li>Live chat</li>
+                        <li>How it works</li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-2 col-md-4 col-6 my-3">
+                    <h6>Our Brands</h6>
+                    <ul>
+                        <li>Toyota</li>
+                        <li>Porsche</li>
+                        <li>Audi</li>
+                        <li>BMW</li>
+                        <li>Ford</li>
+                        <li>Nissan</li>
+                        <li>Peugeot</li>
+                        <li>Volkswagen</li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-2 col-md-4 col-6 my-3">
+                    <h6>Vehicles Type</h6>
+                    <ul>
+                        <li>Sedan</li>
+                        <li>Hatchback</li>
+                        <li>SUV</li>
+                        <li>Hybrid</li>
+                        <li>Electric</li>
+                        <li>Coupe</li>
+                        <li>Truck</li>
+                        <li>Convertible</li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <h6>Sale Hours</h6>
+                    <p>Monday – Friday: 09:00AM – 09:00 PM</p>
+                    <p>Saturday: 09:00AM – 07:00PM</p>
+                    <p>Sunday: Closed</p>
+
+                    <h6 class="mt-4">Connect With Us</h6>
+                    <div class="social-icons">
+                        <i class="bi bi-facebook"></i>
+                        <i class="bi bi-twitter"></i>
+                        <i class="bi bi-instagram"></i>
+                        <i class="bi bi-linkedin"></i>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom d-flex justify-content-between flex-wrap">
+                <p>© 2025 exemple.com. All rights reserved.</p>
+                <div>
+                    <span>Terms & Conditions</span>
+                    <span> • </span>
+                    <span>Privacy Notice</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="plugins/bootstrap/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
